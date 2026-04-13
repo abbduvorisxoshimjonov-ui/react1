@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+  </head>
+  <body>
+    <nav class="nav">
+      <div class="nav_box">
+        <a href="/" class="nav_logo">Mars market</a>
+        <div class="nav_mini_box">
+          <img class="main__img" src="./Group 2 (1).svg" alt="" />
+          <img class="main__img" src="./image 1.svg" alt="" />
+        </div>
+      </div>
+    </nav>
+    <main class="main">
+      <div class="conteiner">
+        <div class="main_box">
+          <input class="inp" placeholder="Search product..." type="text" />
+
+          <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+              <div id="images" class="swiper-slide"></div>
+            </div>
+
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
+          </div>
+
+          <div id="list"></div>
+        </div>
+      </div>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="./main.js"></script>
+    <script src="./app.js"></script>
+    
+  </body>
+</html>
